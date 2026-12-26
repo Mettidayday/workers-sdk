@@ -1,0 +1,20 @@
+{
+	"name": "@playground/containers",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build:default": "vite build",
+		"check:type": "pnpm run typegen && tsrs --build",
+		"dev": "vite dev",
+		"preview": "vite preview",
+		"typegen": "cf workers types --include-runtime=false"
+	},
+	"devDependencies": {
+		"@cloudflare/vite-plugin": "workspace:*",
+		"@cloudflare/workers-tsconfig": "workspace:*",
+		"@cloudflare/workers-types": "catalog:default",
+		"cf": "catalog:default",
+		"typescript": "catalog:default",
+		"vite": "catalog:default"
+	}
+}

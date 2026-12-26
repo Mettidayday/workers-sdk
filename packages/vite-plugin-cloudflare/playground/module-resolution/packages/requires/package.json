@@ -1,0 +1,22 @@
+{
+	"name": "@playground/module-resolution-requires",
+	"version": "1.0.0",
+	"private": true,
+	"exports": {
+		"./ext": {
+			"types": "./ext.d.ts",
+			"default": "./ext.js"
+		},
+		"./no-ext": {
+			"types": "./no-ext.d.ts",
+			"default": "./no-ext.js"
+		},
+		"./json": {
+			"types": "./json.d.ts",
+			"default": "./json.js"
+		},
+		"./excluded": {
+			"default": "./excluded.js"
+		}
+	}
+}

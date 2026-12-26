@@ -1,0 +1,21 @@
+{
+	"$schema": "http://turbo.build/schema.json",
+	"extends": ["//"],
+	"tasks": {
+		"test:ci": {
+			"inputs": [
+				"$TURBO_EXTENDS$",
+				"../packages/*/package.json",
+				"../packages/miniflare/test/**/*.spec.ts",
+				"../packages/miniflare/vitest.config.mts",
+				"../packages/wrangler/**/__tests__/**/*.test.ts",
+				"../packages/wrangler/**/__tests__/**/*.test.tsx",
+				"../packages/wrangler/vitest.config.mts"
+			],
+			"dependsOn": ["build"]
+		},
+		"build": {
+			"env": ["PUBLISHED_PACKAGES"]
+		}
+	}
+}

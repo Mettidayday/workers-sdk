@@ -1,0 +1,30 @@
+# Codeowners Plus - Advanced Configuration
+# See: https://github.com/multimediallc/codeowners-plus
+# See: CODEOWNERS.md for full documentation
+
+# Directories to ignore (no ownership checks, reduces review noise)
+ignore = []
+
+# Show detailed file-to-owner mapping in PR comments
+detailed_reviewers = true
+
+# Don't dismiss stale reviews when new changes are pushed
+disable_smart_dismissal = true
+
+# Suppress warnings for intentionally unowned files (e.g. pnpm-lock.yaml)
+suppress_unowned_warning = true
+
+[enforcement]
+# Codeowners Plus doesn't approve PRs itself. It runs as @workers-devprod, which
+# can read team membership, but the native CODEOWNERS owner is @ant-approval-bot.
+# The workflow's "Sync Approver Review" step approves as @ant-approval-bot when
+# Codeowners Plus reports all ownership rules satisfied, and withdraws that
+# approval when they no longer are. That approval is the merge gate, so the check
+# itself never fails.
+approval = false
+fail_check = false
+
+[admin_bypass]
+# Allow repo admins to bypass codeowner requirements in emergencies
+# by submitting an approval review containing "Codeowners Bypass" text
+enabled = true

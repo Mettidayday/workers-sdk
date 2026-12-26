@@ -1,0 +1,26 @@
+{
+	"name": "@fixture/browser-run",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check:type": "pnpm run typegen && tsrs --build",
+		"deploy": "cf deploy",
+		"dev": "cf dev",
+		"start": "cf dev",
+		"test": "vitest",
+		"test:ci": "vitest run",
+		"typegen": "cf workers types --include-runtime=false"
+	},
+	"devDependencies": {
+		"@cloudflare/playwright": "^1.4.0",
+		"@cloudflare/puppeteer": "^2.0.1",
+		"@cloudflare/vitest-plugin": "workspace:*",
+		"@cloudflare/workers-tsconfig": "workspace:*",
+		"@cloudflare/workers-types": "catalog:default",
+		"@types/node": "catalog:default",
+		"cf": "catalog:default",
+		"typescript": "catalog:default",
+		"vitest": "catalog:default",
+		"wrangler": "workspace:*"
+	}
+}

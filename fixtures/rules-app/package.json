@@ -1,0 +1,14 @@
+{
+	"name": "@fixture/rules-basic",
+	"private": true,
+	"description": "",
+	"keywords": [],
+	"license": "ISC",
+	"author": "",
+	"scripts": {
+		"check:type": "tsrs"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "catalog:default"
+	}
+}

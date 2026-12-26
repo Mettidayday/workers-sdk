@@ -1,0 +1,29 @@
+{
+	"name": "create-cloudflare",
+	"version": "3.0.0",
+	"description": "A migration notice for the retired Create Cloudflare CLI.",
+	"keywords": [
+		"cloudflare",
+		"cloudflare workers",
+		"serverless",
+		"serverless application",
+		"workers"
+	],
+	"license": "MIT OR Apache-2.0",
+	"author": "wrangler@cloudflare.com",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/cloudflare/workers-sdk.git",
+		"directory": "packages/create-cloudflare"
+	},
+	"bin": "./bin/c3.js",
+	"files": [
+		"bin"
+	],
+	"volta": {
+		"extends": "../../package.json"
+	},
+	"workers-sdk": {
+		"type": "cli"
+	}
+}
